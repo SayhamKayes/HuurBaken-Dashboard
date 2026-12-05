@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-alabaster: #f7f5f0;
+  --color-parchment: #efece4;
+  --color-stone-border: #dfd9cd;
+  --color-pine: #142620;
+  --color-pine-light: #1e382f;
+  --color-pine-deep: #0d1a16;
+  --color-brass: #b89146;
+  --color-brass-light: #d5b470;
+  --color-brass-soft: #f2ead8;
+  --color-ink: #161a18;
+  --color-muted: #535c56;
+  --color-danger: #b42318;
+  --color-danger-bg: #fef3f2;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  :where(a:any-link, button, input, select, textarea):focus-visible {
+    outline: 3px solid var(--color-brass);
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+  }
+}
+
+.admin-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.875rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid #d4cdc0;
+  background-color: #ffffff;
+  color: var(--color-ink);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-input:focus {
+  border-color: var(--color-pine);
+  box-shadow: 0 0 0 3px rgba(20, 38, 32, 0.1);
+  outline: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+dialog.admin-dialog {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: min(94vw, 44rem);
+  max-height: 92dvh;
+  overflow: visible;
+}
+
+dialog.admin-dialog[open] {
+  display: grid;
+}
+
+dialog.admin-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.admin-dialog::backdrop {
+  background: rgba(13, 26, 22, 0.65);
+  backdrop-filter: blur(5px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
