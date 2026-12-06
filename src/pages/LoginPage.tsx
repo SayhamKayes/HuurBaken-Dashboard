@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
-import { AlertCircle, Building2, Eye, EyeOff, Lock } from 'lucide-react'
+import { AlertCircle, Eye, EyeOff, Lock } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
+import logoImg from '../assets/logo.png'
 import { useAuth } from '../hooks/useAuth'
 
 export function LoginPage() {
@@ -40,15 +41,15 @@ export function LoginPage() {
         transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
         className="w-full max-w-md rounded-3xl border border-white/15 bg-alabaster p-7 sm:p-9 shadow-2xl"
       >
-        <div className="flex items-center gap-3 mb-7">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-pine text-brass-light">
-            <Building2 className="h-6 w-6" aria-hidden="true" />
-          </div>
+        <div className="flex flex-col items-center text-center gap-2.5 mb-7">
+          <img
+            src={logoImg}
+            alt="HuurBaken"
+            className="h-20 w-auto object-contain"
+          />
           <div>
-            <h1 className="font-display text-3xl font-semibold text-pine leading-none">
-              Huurbaken
-            </h1>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brass mt-1">
+            <h1 className="sr-only">HuurBaken Admin Portal</h1>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brass">
               Dedicated Admin Portal
             </p>
           </div>

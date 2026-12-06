@@ -14,6 +14,7 @@ import {
 } from 'lucide-react'
 import { useState } from 'react'
 import { NavLink, Outlet, useNavigate } from 'react-router-dom'
+import logoImg from '../assets/logo.png'
 import { useAuth } from '../hooks/useAuth'
 
 const NAV_ITEMS = [
@@ -40,19 +41,18 @@ export function AdminLayout() {
   const sidebarContent = (
     <div className="flex h-full flex-col justify-between bg-pine text-alabaster">
       <div>
-        <div className="flex items-center justify-between px-6 py-6 border-b border-white/10">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-pine-light border border-brass-light/40">
-              <Building2 className="h-5 w-5 text-brass-light" aria-hidden="true" />
+        <div className="flex items-center justify-between px-5 py-5 border-b border-white/10">
+          <div className="flex flex-col gap-2">
+            <div className="inline-flex items-center rounded-2xl bg-white/95 px-3 py-2 shadow-sm w-fit">
+              <img
+                src={logoImg}
+                alt="HuurBaken Admin Portal"
+                className="h-10 w-auto object-contain"
+              />
             </div>
-            <div>
-              <p className="font-display text-xl font-semibold leading-none tracking-wide">
-                Huurbaken
-              </p>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brass-light mt-1">
-                Admin Portal
-              </p>
-            </div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brass-light pl-1">
+              Admin Portal
+            </p>
           </div>
           <button
             type="button"

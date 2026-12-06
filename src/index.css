@@ -1,20 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  /* Real-Estate Prestige Typography: Playfair Display (Headings) + DM Sans (Body & UI) */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
 
-  --color-alabaster: #f7f5f0;
-  --color-parchment: #efece4;
-  --color-stone-border: #dfd9cd;
-  --color-pine: #142620;
-  --color-pine-light: #1e382f;
-  --color-pine-deep: #0d1a16;
-  --color-brass: #b89146;
-  --color-brass-light: #d5b470;
-  --color-brass-soft: #f2ead8;
-  --color-ink: #161a18;
-  --color-muted: #535c56;
+  /* HuurBaken Logo-Matched Brand Palette (Maritime Navy + Beacon Amber/Gold) */
+  --color-alabaster: #f8f9fb;
+  --color-parchment: #eef2f6;
+  --color-stone-border: #d8e0ea;
+  --color-pine: #0f2d4e;
+  --color-pine-light: #183e68;
+  --color-pine-deep: #091d34;
+  --color-brass: #d87e2a;
+  --color-brass-light: #e8a33d;
+  --color-brass-soft: #fdf3e4;
+  --color-ink: #0d1b2a;
+  --color-muted: #4f6072;
   --color-danger: #b42318;
   --color-danger-bg: #fef3f2;
 }
@@ -54,7 +56,7 @@
   min-height: 44px;
   padding: 0.6rem 0.875rem;
   border-radius: 0.75rem;
-  border: 1.5px solid #d4cdc0;
+  border: 1.5px solid #c5d0de;
   background-color: #ffffff;
   color: var(--color-ink);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -62,7 +64,7 @@
 
 .admin-input:focus {
   border-color: var(--color-pine);
-  box-shadow: 0 0 0 3px rgba(20, 38, 32, 0.1);
+  box-shadow: 0 0 0 3px rgba(15, 45, 78, 0.14);
   outline: none;
 }
 
@@ -89,9 +91,8 @@ dialog.admin-dialog:modal {
 }
 
 dialog.admin-dialog::backdrop {
-  background: rgba(13, 26, 22, 0.65);
+  background: rgba(9, 29, 52, 0.68);
   backdrop-filter: blur(5px);
   overflow: hidden;
   overscroll-behavior: contain;
 }
-

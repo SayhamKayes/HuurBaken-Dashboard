@@ -29,11 +29,35 @@ flowchart LR
 | :--- | :--- | :--- |
 | **Core** | React `19` + TypeScript `5.8` (`.tsx`) | Strict type-safe admin dashboard |
 | **Build Tool** | Vite `6.3` | Dedicated `port: 5174` + `/api` proxy to Django |
-| **Styling** | Tailwind CSS `4.1` (`@tailwindcss/vite`) | Consistent Huurbaken Pine/Alabaster/Brass design language |
+| **Styling** | Tailwind CSS `4.1` (`@tailwindcss/vite`) | Logo-matched HuurBaken Maritime Navy (`#0F2D4E`) & Beacon Amber (`#D87E2A`) theme |
+| **Typography** | **Playfair Display** + **DM Sans** | Real-estate editorial serif headings paired with clean geometric dashboard sans-serif |
 | **Animations** | Framer Motion `12` | Smooth card entrances and responsive mobile sidebar drawer |
 | **Routing** | React Router DOM `7.5` | Protected route guards (`ProtectedLayout`) & modular admin views |
 | **Icons** | `lucide-react` | Dashboard & action iconography |
 | **Security** | DRF Token Auth + `X-Robots-Tag: noindex` | Staff-only API access + prevents search-engine indexing of admin domain |
+
+---
+
+## Brand Identity (Typography & Logo-Matched Colors)
+
+### Typography
+- **Display & Headings:** `Playfair Display` (Google Fonts — weights `500`, `600`, `700`)
+- **Dashboard UI, Tables & Forms:** `DM Sans` (Google Fonts — weights `400`, `500`, `600`, `700`)
+
+### Color Palette (Extracted from `logo.png`)
+| Role | Name | Hex Code | Usage |
+| :--- | :--- | :--- | :--- |
+| **Primary Brand** | Maritime Navy | `#0F2D4E` | Sidebar, login screen, modal headers, primary buttons |
+| **Primary Hover** | Harbour Navy | `#183E68` | Hover states, dark surfaces |
+| **Deep Surface** | Midnight Navy | `#091D34` | Modal & drawer overlays |
+| **Primary Accent** | Beacon Amber | `#D87E2A` | Active accents, icons, focus rings |
+| **Accent Glow** | Sunlit Beacon Gold | `#E8A33D` | Active sidebar pill, dark-background highlights |
+| **Soft Highlight** | Warm Beacon Tint | `#FDF3E4` | Subtle warm callouts |
+| **Workspace Canvas** | Ivory Snow | `#F8F9FB` | Main dashboard background |
+| **Secondary Surface** | Harbour Mist | `#EEF2F6` | Table headers & secondary panels |
+| **Border** | Harbour Stone | `#D8E0EA` | Card & table dividers |
+| **Primary Text** | Deep Slate Ink | `#0D1B2A` | Table rows & primary UI text |
+| **Secondary Text** | Harbour Slate | `#4F6072` | Subtitles & metadata |
 
 ---
 
@@ -56,8 +80,9 @@ flowchart LR
 ```text
 Admin/
 ├── public/
-│   └── favicon.svg
+│   └── favicon.png
 ├── src/
+│   ├── assets/                  # Official HuurBaken logo.png & favicon.png
 │   ├── components/
 │   │   └── StatusBadge.tsx      # Accessible lead & callback status badges
 │   ├── Context/
